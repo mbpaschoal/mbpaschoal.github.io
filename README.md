@@ -4,15 +4,23 @@
 
 ## English
 
-Start with a decision. Would you flag a filing for urgent review, record a second distribution or attribute a flight delay to weather? Choose **Demos** to explore the three working projects. Open **Method and results** to see what each test measured. The other seven projects are planned.
+Choose **Demos** for three browser simulations. Open **How to check the result** for a clue, or **Earlier versions** for the original apps, code and studies. The other seven projects are planned.
 
-For a longer exercise, [review a filing after a batch retry in LegalFlow v16](https://mbpaschoal.github.io/legal-workflow-automation/v16/#pilot-en), [resume an interrupted fund close in Fund v8](https://mbpaschoal.github.io/fund-intelligence-ai/v8/) or [investigate conflicting flight records in Flight v1.0.0](https://mbpaschoal.github.io/flight-evidence-ai/demo-01/). All three are simulations. Their results cannot predict performance or savings in production.
+- [LegalFlow v16.1](https://mbpaschoal.github.io/legal-workflow-automation/v16.1/#pilot-en) · Find the urgent request that lost its priority flag after a batch retry.
+- [Fund Intelligence v8.1.0](https://mbpaschoal.github.io/fund-intelligence-ai/v8.1/) · Check two payments and a duplicate receipt before closing the quarter.
+- [Flight Evidence v1.1.0](https://mbpaschoal.github.io/flight-evidence-ai/demo-01-v1-1/) · Match two tickets to the correct flight dates.
+
+The examples use fictional records. Their results cannot predict performance or savings in production.
 
 ## Português
 
-Por onde começar? Em **Demos**, escolha uma das três tarefas disponíveis. Confira se a petição pede uma medida urgente, investigue um possível pagamento em duplicidade ou avalie se os registros do tempo ajudam a explicar um atraso. Abra **Método e resultados** para conferir o que cada teste mediu. Os outros sete projetos estão em planejamento.
+Escolha **Demos** para ver as três simulações no navegador. Abra **Como conferir o resultado** para encontrar uma pista ou **Versões anteriores** para consultar os aplicativos originais, o código e os estudos. Os outros sete projetos estão em planejamento.
 
-Para acompanhar um caso com mais etapas, [revise uma petição após o reenvio de um lote no LegalFlow v16](https://mbpaschoal.github.io/legal-workflow-automation/v16/#pilot), [retome um fechamento interrompido no Fund v8](https://mbpaschoal.github.io/fund-intelligence-ai/v8/) ou [investigue registros divergentes no Flight v1.0.0](https://mbpaschoal.github.io/flight-evidence-ai/demo-01/). As três simulações usam dados fictícios. Os resultados não permitem prever desempenho ou economia em produção.
+- [LegalFlow v16.1](https://mbpaschoal.github.io/legal-workflow-automation/v16.1/#pilot) · Identifique o pedido urgente que perdeu a prioridade após o reenvio de um lote.
+- [Fund Intelligence v8.1.0](https://mbpaschoal.github.io/fund-intelligence-ai/v8.1/) · Confira duas parcelas e um comprovante repetido antes de fechar o trimestre.
+- [Flight Evidence v1.1.0](https://mbpaschoal.github.io/flight-evidence-ai/demo-01-v1-1/) · Associe cada bilhete à data correta do voo.
+
+Os exemplos usam registros fictícios. Os resultados não permitem prever desempenho ou economia em produção.
 
 ## Local preview / Prévia local
 

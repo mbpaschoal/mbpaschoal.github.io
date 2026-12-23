@@ -1,5 +1,10 @@
 # Changes / Alterações
 
+## v1.2.0 · 2026-12-23
+
+- Featured LegalFlow v16.1, Fund v8.1.0 and Flight v1.1.0 with matching case studies, code and videos. Earlier versions remain available on each card.
+- Destaque para LegalFlow v16.1, Fund v8.1.0 e Flight v1.1.0 com estudos, código e vídeos correspondentes. Cada cartão mantém o acesso às versões anteriores.
+
 ## v1.1.0 · 2026-12-23
 
 - Clarified what each demo tests and how to find the legal intake, fund close and flight investigation simulations. All previous links still work.
