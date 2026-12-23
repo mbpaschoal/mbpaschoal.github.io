@@ -39,13 +39,13 @@ h2{font-size:clamp(36px,4vw,68px)}
 .tabs{gap:4px;flex-wrap:wrap}
 button{background:none;border:0;border-radius:28px;min-height:44px;padding:8px 16px;font-weight:670;font-size:15px}
 #count{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 2.35vw}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 2.35vw}
 article{min-width:0;display:flex;flex-direction:column;align-items:flex-start}
 .art{width:100%;display:block;position:relative;border-radius:30px 30px 30px 4px;overflow:hidden;color:var(--ink)}
 .art svg{display:block;width:100%;height:auto}
 .art:hover svg{transform:scale(1.03)}
 .art svg{transition:transform .2s}
-.legal{background:#ffd9cd}.fund{background:#ccebdc}.flight{background:#d6e7ff}
+.lab{background:#e9dfff}.legal{background:#ffd9cd}.fund{background:#ccebdc}.flight{background:#d6e7ff}
 .label{font-size:14px;color:var(--muted);margin:22px 0 8px;font-weight:650}
 h3{font-size:clamp(25px,2.3vw,42px);line-height:1.1;overflow-wrap:anywhere}
 article p{margin:14px 0 20px}
@@ -69,6 +69,8 @@ details p{margin:5px 0 14px}details a{display:inline-flex;align-items:center;min
 .foot{gap:10px 24px;flex-wrap:wrap;font-size:15px}
 footer{padding-bottom:28px}footer img{width:44px}footer p{color:var(--muted);font-size:14px}
 .stripe{display:flex;height:10px}.stripe i{flex:1}.stripe i:nth-child(1){background:#eb215c}.stripe i:nth-child(2){background:#fc7115}.stripe i:nth-child(3){background:#ffbb05}.stripe i:nth-child(4){background:#03a366}.stripe i:nth-child(5){background:#1665dc}.stripe i:nth-child(6){background:#8037cd}
+@media(min-width:1260px){.cards h3{font-size:clamp(24px,1.92vw,34px)}.cards .links{gap:0 12px}.cards article>p{font-size:16px}}
+@media(max-width:1259px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:1000px){.hero{grid-template-columns:55% 45%}h1{font-size:6.9vw}.cards{gap:24px}.planned{grid-template-columns:1fr 1.2fr auto}header{gap:14px}nav{gap:20px}.tabs button{padding-inline:12px}}
 @media(max-width:800px){header{flex-wrap:wrap;padding-block:15px}.brand{margin-right:auto;font-size:17px;max-width:200px;gap:8px}.brand img{width:40px}
 #menu{display:block;padding:4px 10px}.lang a{width:44px}.tools{gap:4px}

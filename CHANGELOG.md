@@ -1,5 +1,10 @@
 # Changes / Alterações
 
+## v1.3.0 · 2026-12-23
+
+- Added AI Reliability Lab v1.0.0 to the four live demos. Compare rules, inspect a missed deadline alert and decide whether to release the update.
+- O AI Reliability Lab v1.0.0 integra as quatro demonstrações. Compare regras, confira o alerta de prazo que faltou e decida se a atualização deve ser liberada.
+
 ## v1.2.0 · 2026-12-23
 
 - Featured LegalFlow v16.1, Fund v8.1.0 and Flight v1.1.0 with matching case studies, code and videos. Earlier versions remain available on each card.
