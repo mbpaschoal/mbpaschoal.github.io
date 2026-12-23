@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; form-action 'none'; connect-src 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Maria Beatriz Paschoal · Applied AI portfolio</title>
-<meta name="description" content="Projects in legal intake, fund operations and flight analysis. Explore the data and trace each decision to its source.">
+<meta name="description" content="A court filing mentions an injunction. A payment appears twice. A flight runs late. In each demo, you check the records and decide what to do next.">
 <link rel="alternate" hreflang="en" href="https://mbpaschoal.github.io/en/">
 <link rel="alternate" hreflang="pt-BR" href="https://mbpaschoal.github.io/">
 <link rel="icon" href="../mark.svg">
@@ -37,7 +37,7 @@
 <div>
 <h1>Applied AI for<br>operations<span>.</span>
 </h1>
-<p>Projects in legal intake, fund operations and flight analysis. Explore the data and trace each decision to its source.</p>
+<p>A court filing mentions an injunction. A payment appears twice. A flight runs late. In each demo, you check the records and decide what to do next.</p>
 <div class="actions">
 <a tabindex="0" class="pill" href="#projects" data-demos>Explore demos ↓</a>
 <a tabindex="0" href="#about">About me</a>
@@ -78,16 +78,18 @@
 </a>
 <div class="label">Legal intake · v10.5</div>
 <h3>LegalFlow AI</h3>
-<p>Is the request urgent or does it cite a previous ruling? Check the source page before routing the filing.</p>
+<p>Does the filing seek an injunction or just quote an earlier ruling? LegalFlow highlights the passage so you can check the original page before routing the case.</p>
 <a tabindex="0" class="pill" href="https://mbpaschoal.github.io/legal-workflow-automation/" aria-label="Open demo · LegalFlow AI">Open demo ↗</a>
 <div class="links">
 <a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/blob/main/docs/discovery.md">Case study</a>
 <a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation">GitHub ↗</a>
+<a tabindex="0" href="https://mbpaschoal.github.io/legal-workflow-automation/v16/#pilot-en">Simulate legal intake · v16 ↗</a>
 </div>
 <details>
 <summary>Method and results</summary>
-<p>Page-level rules and optional OCR. On 24 held-out synthetic codes, both browsers offered an exact candidate for every code. For 12 codes they also offered a wrong one. Human review matters.</p>
+<p>Check who made the request and why. A separate test measured how well the tool read codes from images. Both browsers showed the correct option for all 24 synthetic numeric codes. In 12 cases, they also showed an incorrect one. The tool misread all four examples that mixed letters and numbers. Always check the image.</p>
 <a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/blob/main/docs/v10.5-en.webm">Watch video ↗</a>
+<p><a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/tree/v16">Simulation source ↗</a></p>
 </details>
 </article>
 <article data-project="fund-intelligence-ai" data-status="demo" id="fund-intelligence-ai">
@@ -106,18 +108,18 @@
 </a>
 <div class="label">Fund operations · v6.0</div>
 <h3>Fund Intelligence AI</h3>
-<p>Two distributions share an amount and a date. Investigate a possible duplicate and see how it changes the fund balance.</p>
+<p>Two distributions have the same date and amount. Check the receipts before you close the books and see how a duplicate entry affects the fund balance.</p>
 <a tabindex="0" class="pill" href="https://mbpaschoal.github.io/fund-intelligence-ai/" aria-label="Open demo · Fund Intelligence AI">Open demo ↗</a>
 <div class="links">
 <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/main/CASE.md">Case study</a>
 <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai">GitHub ↗</a>
-<a tabindex="0" href="https://mbpaschoal.github.io/fund-intelligence-ai/v8/">Business simulation v8 ↗</a>
+<a tabindex="0" href="https://mbpaschoal.github.io/fund-intelligence-ai/v8/">Simulate a fund close · v8 ↗</a>
 </div>
 <details>
 <summary>Method and results</summary>
-<p>In the Horizonte example, the expected balance is BRL 71. Counting a BRL 4 distribution twice yields BRL 67. The browser recalculates the ledger. OCR and persistent storage require a local installation.</p>
+<p>The fictional Horizonte fund opens at BRL 75 and closes at BRL 71 on the statement. Deducting BRL 4 for each entry, HZ-D1 and HZ-D2, leaves BRL 67. The difference suggests a duplicate, but both payments could be legitimate. Check the transaction IDs before removing either entry. The demo recalculates the balance in your browser. Reading text from images and saving data between sessions require a local installation.</p>
 <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/main/docs/demo.webm">Watch video ↗</a>
-<p><a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/tree/v8-browser">Simulation source ↗</a> · <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/v7-pilot/PILOT.md">Local rehearsal v7 ↗</a></p>
+<p><a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/tree/v8-browser">Simulation source ↗</a> · <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/v7-pilot/PILOT.md">Local pilot guide · v7 ↗</a></p>
 </details>
 </article>
 <article data-project="flight-evidence-ai" data-status="demo" id="flight-evidence-ai">
@@ -136,16 +138,16 @@
 </a>
 <div class="label">Flight investigation · v2.1</div>
 <h3>Flight Evidence AI</h3>
-<p>Reconstruct a delay or cancellation using flight and weather records. See which facts have sources and which questions remain open.</p>
+<p>Did bad weather delay the flight? Compare flight times with conditions at the departure and arrival airports to see how much the records can tell you.</p>
 <a tabindex="0" class="pill" href="https://mbpaschoal.github.io/flight-evidence-ai/" aria-label="Open demo · Flight Evidence AI">Open demo ↗</a>
 <div class="links">
 <a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/blob/main/CASE.md">Case study</a>
 <a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai">GitHub ↗</a>
-<a tabindex="0" href="https://mbpaschoal.github.io/flight-evidence-ai/demo-01/">Business simulation ↗</a>
+<a tabindex="0" href="https://mbpaschoal.github.io/flight-evidence-ai/demo-01/">Simulate an investigation · v1.0.0 ↗</a>
 </div>
 <details>
 <summary>Method and results</summary>
-<p>The January 2024 sample covers 319 flights between Manaus and Guarulhos and 638 weather matches. A weather observation alone cannot establish why a flight was delayed.</p>
+<p>The sample covers 319 flights between Manaus and Guarulhos in January 2024. You can check the weather at both ends of each flight, for 638 comparisons in all. Rain at departure time alone doesn’t establish what caused a delay.</p>
 <a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/blob/main/docs/demo.webm">Watch video ↗</a>
 <p><a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/tree/demo-01">Simulation source ↗</a></p>
 </details>
@@ -157,7 +159,7 @@
 <div class="label">Planned</div>
 <h3>AI Reliability Lab</h3>
 </div>
-<p>Compare document reader versions and identify urgent requests missed by an update.</p>
+<p>Which urgent requests did the document reader miss after the update?</p>
 <a tabindex="0" href="https://github.com/mbpaschoal/ai-reliability-lab" aria-label="GitHub · AI Reliability Lab">GitHub ↗</a>
 </article>
 <article class="planned" data-project="enterprise-ai-deployment" data-status="planned">
@@ -165,7 +167,7 @@
 <div class="label">Planned</div>
 <h3>Enterprise AI Deployment</h3>
 </div>
-<p>Simulate a rollout, test an integration failure and decide whether to expand the pilot.</p>
+<p>An integration fails during a pilot. The team needs to decide whether the rollout can proceed.</p>
 <a tabindex="0" href="https://github.com/mbpaschoal/enterprise-ai-deployment" aria-label="GitHub · Enterprise AI Deployment">GitHub ↗</a>
 </article>
 <article class="planned" data-project="legal-intelligence-platform" data-status="planned">
@@ -173,7 +175,7 @@
 <div class="label">Planned</div>
 <h3>Legal Intelligence Platform</h3>
 </div>
-<p>Coordinate case reviews between analysts and managers, from the first alert to a correction.</p>
+<p>When a case is flagged, analysts and managers need to know who will review it and follow up.</p>
 <a tabindex="0" href="https://github.com/mbpaschoal/legal-intelligence-platform" aria-label="GitHub · Legal Intelligence Platform">GitHub ↗</a>
 </article>
 <article class="planned" data-project="legal-agent-lab" data-status="planned">
@@ -181,7 +183,7 @@
 <div class="label">Planned</div>
 <h3>Legal Agent Lab</h3>
 </div>
-<p>Compare the quality and cost of a simple review with a team of specialized agents.</p>
+<p>Is it worth splitting a review across specialist agents? The test will compare cost and quality against a basic document review workflow.</p>
 <a tabindex="0" href="https://github.com/mbpaschoal/legal-agent-lab" aria-label="GitHub · Legal Agent Lab">GitHub ↗</a>
 </article>
 <article class="planned" data-project="legal-ops-intelligence" data-status="planned">
@@ -189,7 +191,7 @@
 <div class="label">Planned</div>
 <h3>Legal Ops Intelligence</h3>
 </div>
-<p>Locate bottlenecks and trace case costs back to individual expenses.</p>
+<p>Where do cases pile up, and which expenses drive the cost of each case?</p>
 <a tabindex="0" href="https://github.com/mbpaschoal/legal-ops-intelligence" aria-label="GitHub · Legal Ops Intelligence">GitHub ↗</a>
 </article>
 <article class="planned" data-project="legal-voice-ai" data-status="planned">
@@ -197,7 +199,7 @@
 <div class="label">Planned</div>
 <h3>Legal Voice AI</h3>
 </div>
-<p>Structure intake in Portuguese and English and confirm ambiguous details before handoff.</p>
+<p>During a call in English or Portuguese, an ambiguous date needs to be confirmed before the team receives the case summary.</p>
 <a tabindex="0" href="https://github.com/mbpaschoal/legal-voice-ai" aria-label="GitHub · Legal Voice AI">GitHub ↗</a>
 </article>
 <article class="planned" data-project="pitwall-ai-engineer" data-status="planned">
@@ -205,7 +207,7 @@
 <div class="label">Planned</div>
 <h3>Pitwall AI Engineer</h3>
 </div>
-<p>Explore race questions using only information available on the selected date.</p>
+<p>What did we know about the race at the time? The analysis will use only the data available by the date you pick.</p>
 <a tabindex="0" href="https://github.com/mbpaschoal/pitwall-ai-engineer" aria-label="GitHub · Pitwall AI Engineer">GitHub ↗</a>
 </article>
 </div>
@@ -214,8 +216,8 @@
 <div class="bio">
 <h2>About me</h2>
 <div>
-<p>I’m Maria Beatriz Paschoal. I build applied AI projects for legal and financial operations. I start with the decision someone needs to make and examine where automation can help.</p>
-<p>My work combines process analysis, data extraction, reliability testing and AI deployment. I use synthetic examples and documented public sources. Business scenarios are simulations.</p>
+<p>I’m Maria Beatriz Paschoal. I’m interested in what happens between a system flagging a problem and someone deciding what to do about it. A payment that looks like a duplicate could be a second, legitimate distribution.</p>
+<p>That’s why I want anyone reviewing a result to be able to trace it back to a filing, a ledger entry or a flight record. I use fictional examples and public data with named sources. The simulations let you test a decision without predicting how a real deployment would perform.</p>
 <a tabindex="0" href="https://github.com/mbpaschoal">My GitHub profile ↗</a>
 </div>
 </div>
