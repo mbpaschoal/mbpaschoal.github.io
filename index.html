@@ -19,7 +19,7 @@
 <header id="top">
 <a tabindex="0" class="brand" href="#top">
 <img src="./mark.svg" alt="">Maria Beatriz Paschoal</a>
-<button id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
+<button tabindex="0" id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
 <nav id="nav">
 <a tabindex="0" href="#projects">Projetos</a>
 <a tabindex="0" href="#about">Sobre mim</a>
@@ -49,16 +49,16 @@
 <div class="head">
 <h2>Projetos</h2>
 <div class="tabs" role="group" aria-label="Filtrar projetos">
-<button data-filter="all" aria-pressed="true">Todos (10)</button>
-<button data-filter="demo" aria-pressed="false">Demos (4)</button>
-<button data-filter="planned" aria-pressed="false">Planejados (6)</button>
+<button tabindex="0" data-filter="all" aria-pressed="true">Todos (10)</button>
+<button tabindex="0" data-filter="demo" aria-pressed="false">Demos (4)</button>
+<button tabindex="0" data-filter="planned" aria-pressed="false">Sem demo (6)</button>
 </div>
 </div>
 <span id="count" role="status">
 </span>
 <div class="cards">
 <article data-project="legal-workflow-automation" data-status="demo" id="legal-workflow-automation">
-<a tabindex="0" class="art legal" href="https://mbpaschoal.github.io/legal-workflow-automation/v16.1/#pilot" aria-label="Abrir demo · LegalFlow AI v16.1">
+<a tabindex="0" class="art legal" href="https://mbpaschoal.github.io/legal-workflow-automation/v16.2/#pilot" aria-label="Abrir demo · LegalFlow AI v16.2">
 <svg viewBox="0 0 400 220" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <g transform="rotate(-9 200 110)">
 <rect x="128" y="33" width="145" height="167" rx="9" fill="#fb734b"/>
@@ -76,27 +76,28 @@
 </g>
 </svg>
 </a>
-<div class="label">Triagem jurídica · v16.1</div>
+<div class="label">Triagem jurídica · v16.2</div>
 <h3>LegalFlow AI</h3>
-<p>O lote voltou com as três peças, mas um pedido urgente perdeu a prioridade. Compare a página 2 de U-01 com a decisão citada em P-02. Qual caso precisa do advogado primeiro?</p>
-<a tabindex="0" class="pill" href="https://mbpaschoal.github.io/legal-workflow-automation/v16.1/#pilot" aria-label="Abrir demo · LegalFlow AI v16.1">Abrir demo ↗</a>
+<p>Na triagem jurídica, um pedido urgente perdeu a prioridade após o reenvio de três peças. Ajude o advogado a identificar qual delas exige atenção imediata para evitar um atraso.</p>
+<a tabindex="0" class="pill" href="https://mbpaschoal.github.io/legal-workflow-automation/v16.2/#pilot" aria-label="Abrir demo · LegalFlow AI v16.2">Abrir demo ↗</a>
 <div class="links">
-<a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/blob/v16.1/docs/case-v16.md">Estudo de caso</a>
-<a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/tree/v16.1">GitHub ↗</a>
-<a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/blob/v16.1/docs/pilot-pt.webm">Vídeo ↗</a>
+<a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/blob/v16.2/docs/case-v16.md" aria-label="Estudo de caso · LegalFlow AI">Estudo de caso</a>
+<a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/tree/v16.2" aria-label="GitHub ↗ · LegalFlow AI">GitHub ↗</a>
+<a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/blob/v16.2/docs/pilot-pt.webm" aria-label="Vídeo ↗ · LegalFlow AI">Vídeo ↗</a>
 </div>
 <details>
-<summary>Como conferir o resultado</summary>
-<p>Reenvie o lote como analista. Como advogado, confira se a petição pede uma medida urgente ou apenas cita outro processo. O pedido, por si só, não comprova que o juiz o aceitou.</p>
+<summary tabindex="0">Como conferir o resultado</summary>
+<p>Reenvie o lote como analista. Compare a página 2 de U-01 com a decisão citada em P-02. Pedir uma medida urgente não significa que o juiz a concedeu.</p>
 </details>
 <details>
-<summary>Versões anteriores</summary>
-<p><a tabindex="0" href="https://mbpaschoal.github.io/legal-workflow-automation/v16/#pilot">Simulação v16</a> · <a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/tree/v16">Código v16</a></p>
-<p><a tabindex="0" href="https://mbpaschoal.github.io/legal-workflow-automation/">Demo original v10.5</a> · <a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/blob/main/docs/discovery.md">Estudo</a> · <a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/blob/main/docs/v10.5-pt.webm">Vídeo</a> · <a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation">Repositório</a></p>
+<summary tabindex="0">Versões anteriores</summary>
+<p><a tabindex="0" href="https://mbpaschoal.github.io/legal-workflow-automation/v16.1/#pilot" aria-label="Demo v16.1 · LegalFlow AI">Demo v16.1</a> · <a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/blob/v16.1/docs/case-v16.md" aria-label="Estudo v16.1 · LegalFlow AI">Estudo v16.1</a> · <a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/tree/v16.1" aria-label="Código v16.1 · LegalFlow AI">Código v16.1</a> · <a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/blob/v16.1/docs/pilot-pt.webm" aria-label="Vídeo v16.1 · LegalFlow AI">Vídeo v16.1</a></p>
+<p><a tabindex="0" href="https://mbpaschoal.github.io/legal-workflow-automation/v16/#pilot" aria-label="Simulação v16 · LegalFlow AI">Simulação v16</a> · <a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/tree/v16" aria-label="Código v16 · LegalFlow AI">Código v16</a></p>
+<p><a tabindex="0" href="https://mbpaschoal.github.io/legal-workflow-automation/" aria-label="Demo original v10.5 · LegalFlow AI">Demo original v10.5</a> · <a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/blob/main/docs/discovery.md" aria-label="Estudo · LegalFlow AI">Estudo</a> · <a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation/blob/main/docs/v10.5-pt.webm" aria-label="Vídeo · LegalFlow AI">Vídeo</a> · <a tabindex="0" href="https://github.com/mbpaschoal/legal-workflow-automation" aria-label="Repositório · LegalFlow AI">Repositório</a></p>
 </details>
 </article>
 <article data-project="fund-intelligence-ai" data-status="demo" id="fund-intelligence-ai">
-<a tabindex="0" class="art fund" href="https://mbpaschoal.github.io/fund-intelligence-ai/v8.1/" aria-label="Abrir demo · Fund Intelligence AI v8.1.0">
+<a tabindex="0" class="art fund" href="https://mbpaschoal.github.io/fund-intelligence-ai/v8.2/" aria-label="Abrir demo · Fund Intelligence AI v8.2.0">
 <svg viewBox="0 0 400 220" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M108 63h194v115H108z" fill="#03a366"/>
 <rect x="98" y="50" width="195" height="118" rx="9" fill="#faf6e9"/>
@@ -109,27 +110,28 @@
 <path d="M299 148q-19-8-19 4t20 12q0 12-19 8m9-31v38"/>
 </svg>
 </a>
-<div class="label">Operações financeiras · v8.1.0</div>
+<div class="label">Operações financeiras · v8.2.0</div>
 <h3>Fund Intelligence AI</h3>
-<p>O fundo Aurora recebeu US$ 30 em março e US$ 50 em abril. Uma cópia do primeiro comprovante reapareceu. Confira as duas parcelas antes de aprovar o fechamento de junho.</p>
-<a tabindex="0" class="pill" href="https://mbpaschoal.github.io/fund-intelligence-ai/v8.1/" aria-label="Abrir demo · Fund Intelligence AI v8.1.0">Abrir demo ↗</a>
+<p>O fundo Aurora recebeu duas parcelas, de US$ 30 e US$ 50. A equipe de operações encontrou um comprovante repetido. O saldo está correto para a controladoria aprovar o fechamento do segundo trimestre?</p>
+<a tabindex="0" class="pill" href="https://mbpaschoal.github.io/fund-intelligence-ai/v8.2/" aria-label="Abrir demo · Fund Intelligence AI v8.2.0">Abrir demo ↗</a>
 <div class="links">
-<a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/v8.1.0/BROWSER.md">Estudo de caso</a>
-<a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/tree/v8.1.0">GitHub ↗</a>
-<a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/v8.1.0/docs/v8.1-demo.webm">Vídeo ↗</a>
+<a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/v8.2.0/BROWSER.md" aria-label="Estudo de caso · Fund Intelligence AI">Estudo de caso</a>
+<a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/tree/v8.2.0" aria-label="GitHub ↗ · Fund Intelligence AI">GitHub ↗</a>
+<a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/v8.2.0/docs/v8.2-demo.webm" aria-label="Vídeo ↗ · Fund Intelligence AI">Vídeo ↗</a>
 </div>
 <details>
-<summary>Como conferir o resultado</summary>
+<summary tabindex="0">Como conferir o resultado</summary>
 <p>No cenário institucional, compare as linhas 2 e 4 com o comprovante RC-301. O extrato fecha em US$ 151. Se o saldo der US$ 181, investigue a diferença antes de decidir.</p>
 </details>
 <details>
-<summary>Versões anteriores</summary>
-<p><a tabindex="0" href="https://mbpaschoal.github.io/fund-intelligence-ai/v8/">Simulação v8</a> · <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/tree/v8-browser">Código v8</a> · <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/v7-pilot/PILOT.md">Piloto local v7</a></p>
-<p><a tabindex="0" href="https://mbpaschoal.github.io/fund-intelligence-ai/">Demo original v6.0</a> · <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/main/CASE.md">Estudo</a> · <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/main/docs/demo.webm">Vídeo</a> · <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai">Repositório</a></p>
+<summary tabindex="0">Versões anteriores</summary>
+<p><a tabindex="0" href="https://mbpaschoal.github.io/fund-intelligence-ai/v8.1/" aria-label="Demo v8.1.0 · Fund Intelligence AI">Demo v8.1.0</a> · <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/v8.1.0/BROWSER.md" aria-label="Estudo v8.1.0 · Fund Intelligence AI">Estudo v8.1.0</a> · <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/tree/v8.1.0" aria-label="Código v8.1.0 · Fund Intelligence AI">Código v8.1.0</a> · <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/v8.1.0/docs/v8.1-demo.webm" aria-label="Vídeo v8.1.0 · Fund Intelligence AI">Vídeo v8.1.0</a></p>
+<p><a tabindex="0" href="https://mbpaschoal.github.io/fund-intelligence-ai/v8/" aria-label="Simulação v8 · Fund Intelligence AI">Simulação v8</a> · <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/tree/v8-browser" aria-label="Código v8 · Fund Intelligence AI">Código v8</a> · <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/v7-pilot/PILOT.md" aria-label="Piloto local v7 · Fund Intelligence AI">Piloto local v7</a></p>
+<p><a tabindex="0" href="https://mbpaschoal.github.io/fund-intelligence-ai/" aria-label="Demo original v6.0 · Fund Intelligence AI">Demo original v6.0</a> · <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/main/CASE.md" aria-label="Estudo · Fund Intelligence AI">Estudo</a> · <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai/blob/main/docs/demo.webm" aria-label="Vídeo · Fund Intelligence AI">Vídeo</a> · <a tabindex="0" href="https://github.com/mbpaschoal/fund-intelligence-ai" aria-label="Repositório · Fund Intelligence AI">Repositório</a></p>
 </details>
 </article>
 <article data-project="flight-evidence-ai" data-status="demo" id="flight-evidence-ai">
-<a tabindex="0" class="art flight" href="https://mbpaschoal.github.io/flight-evidence-ai/demo-01-v1-1/" aria-label="Abrir demo · Flight Evidence AI v1.1.0">
+<a tabindex="0" class="art flight" href="https://mbpaschoal.github.io/flight-evidence-ai/demo-01-v1-2/" aria-label="Abrir demo · Flight Evidence AI v1.2.0">
 <svg viewBox="0 0 400 220" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M15 168Q128 220 158 148T293 65T402 18" stroke-dasharray="6 10" stroke-width="3"/>
 <circle cx="76" cy="180" r="8" fill="#fc7115"/>
@@ -142,27 +144,28 @@
 </g>
 </svg>
 </a>
-<div class="label">Investigação de voos · v1.1.0</div>
+<div class="label">Investigação de voos · v1.2.0</div>
 <h3>Flight Evidence AI</h3>
-<p>O voo SIM 4120 atrasou 71 minutos em 30 de junho. No dia seguinte, foi cancelado. Confira a data local em cada bilhete para não anexar o cancelamento ao caso errado.</p>
-<a tabindex="0" class="pill" href="https://mbpaschoal.github.io/flight-evidence-ai/demo-01-v1-1/" aria-label="Abrir demo · Flight Evidence AI v1.1.0">Abrir demo ↗</a>
+<p>O voo SIM 4120 atrasou 71 minutos em 30 de junho e foi cancelado no dia seguinte. Ajude a equipe jurídica a conferir a data local dos dois bilhetes para não anexar o cancelamento ao processo errado.</p>
+<a tabindex="0" class="pill" href="https://mbpaschoal.github.io/flight-evidence-ai/demo-01-v1-2/" aria-label="Abrir demo · Flight Evidence AI v1.2.0">Abrir demo ↗</a>
 <div class="links">
-<a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/blob/demo-01-v1.1.0/demo/CASE.md">Estudo de caso</a>
-<a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/tree/demo-01-v1.1.0">GitHub ↗</a>
-<a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/blob/demo-01-v1.1.0/demo/walkthrough.webm">Vídeo ↗</a>
+<a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/blob/demo-01-v1.2.0/demo/CASE.md" aria-label="Estudo de caso · Flight Evidence AI">Estudo de caso</a>
+<a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/tree/demo-01-v1.2.0" aria-label="GitHub ↗ · Flight Evidence AI">GitHub ↗</a>
+<a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/blob/demo-01-v1.2.0/demo/walkthrough.webm" aria-label="Vídeo ↗ · Flight Evidence AI">Vídeo ↗</a>
 </div>
 <details>
-<summary>Como conferir o resultado</summary>
+<summary tabindex="0">Como conferir o resultado</summary>
 <p>No cenário da seguradora, confira o bilhete T-801. Às 23h em Rio Branco já é o dia seguinte em UTC. A data correta liga o bilhete ao voo, mas a causa do atraso continua em aberto.</p>
 </details>
 <details>
-<summary>Versões anteriores</summary>
-<p><a tabindex="0" href="https://mbpaschoal.github.io/flight-evidence-ai/demo-01/">Simulação v1.0.0</a> · <a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/tree/demo-01">Código v1.0.0</a></p>
-<p><a tabindex="0" href="https://mbpaschoal.github.io/flight-evidence-ai/">Demo original v2.1</a> · <a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/blob/main/CASE.md">Estudo</a> · <a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/blob/main/docs/demo.webm">Vídeo</a> · <a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai">Repositório</a></p>
+<summary tabindex="0">Versões anteriores</summary>
+<p><a tabindex="0" href="https://mbpaschoal.github.io/flight-evidence-ai/demo-01-v1-1/" aria-label="Demo v1.1.0 · Flight Evidence AI">Demo v1.1.0</a> · <a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/blob/demo-01-v1.1.0/demo/CASE.md" aria-label="Estudo v1.1.0 · Flight Evidence AI">Estudo v1.1.0</a> · <a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/tree/demo-01-v1.1.0" aria-label="Código v1.1.0 · Flight Evidence AI">Código v1.1.0</a> · <a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/blob/demo-01-v1.1.0/demo/walkthrough.webm" aria-label="Vídeo v1.1.0 · Flight Evidence AI">Vídeo v1.1.0</a></p>
+<p><a tabindex="0" href="https://mbpaschoal.github.io/flight-evidence-ai/demo-01/" aria-label="Simulação v1.0.0 · Flight Evidence AI">Simulação v1.0.0</a> · <a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/tree/demo-01" aria-label="Código v1.0.0 · Flight Evidence AI">Código v1.0.0</a></p>
+<p><a tabindex="0" href="https://mbpaschoal.github.io/flight-evidence-ai/" aria-label="Demo original v2.1 · Flight Evidence AI">Demo original v2.1</a> · <a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/blob/main/CASE.md" aria-label="Estudo · Flight Evidence AI">Estudo</a> · <a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai/blob/main/docs/demo.webm" aria-label="Vídeo · Flight Evidence AI">Vídeo</a> · <a tabindex="0" href="https://github.com/mbpaschoal/flight-evidence-ai" aria-label="Repositório · Flight Evidence AI">Repositório</a></p>
 </details>
 </article>
 <article data-project="ai-reliability-lab" data-status="demo" id="ai-reliability-lab">
-<a tabindex="0" class="art lab" href="https://mbpaschoal.github.io/ai-reliability-lab/v1/" aria-label="Abrir demo · AI Reliability Lab v1.0.0">
+<a tabindex="0" class="art lab" href="https://mbpaschoal.github.io/ai-reliability-lab/v3/" aria-label="Abrir demo · AI Reliability Lab v3.0.0">
 <svg viewBox="0 0 400 220" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
 <g transform="rotate(-8 146 105)">
 <rect x="72" y="36" width="135" height="156" rx="12" fill="#1665dc"/>
@@ -179,30 +182,35 @@
 <circle cx="196" cy="111" r="24" fill="#faf6e9"/><path d="M185 106h22m-22 10h22m-18 8 14-26" stroke-width="5"/>
 </svg>
 </a>
-<div class="label">Avaliação de versões · v1.0.0</div>
+<div class="label">Avaliação de versões · v3.0.0</div>
 <h3>AI Reliability Lab</h3>
-<p>A nova regra acerta mais pedidos, mas deixa uma urgência passar. Compare as versões como parte da equipe de risco. Você aprovaria a troca se ela pudesse fazer a equipe perder um prazo judicial?</p>
-<a tabindex="0" class="pill" href="https://mbpaschoal.github.io/ai-reliability-lab/v1/" aria-label="Abrir demo · AI Reliability Lab v1.0.0">Abrir demo ↗</a>
+<p>A equipe de risco precisa decidir se troca o sistema de triagem. Em 24 pedidos fictícios inéditos, o novo fluxo com Qwen acertou mais casos, mas reteve dois alertas de urgência. Vale correr o risco de perder um prazo?</p>
+<a tabindex="0" class="pill" href="https://mbpaschoal.github.io/ai-reliability-lab/v3/" aria-label="Abrir demo · AI Reliability Lab v3.0.0">Abrir demo ↗</a>
 <div class="links">
-<a tabindex="0" href="https://github.com/mbpaschoal/ai-reliability-lab/blob/v1.0.0/METHOD.md">Estudo de caso</a>
-<a tabindex="0" href="https://github.com/mbpaschoal/ai-reliability-lab/tree/v1.0.0">GitHub ↗</a>
-<a tabindex="0" href="https://github.com/mbpaschoal/ai-reliability-lab/blob/v1.0.0/media/demo.webm">Vídeo ↗</a>
+<a tabindex="0" href="https://github.com/mbpaschoal/ai-reliability-lab/blob/v3.0.0/id-study/REPORT.md" aria-label="Estudo de caso · AI Reliability Lab">Estudo de caso</a>
+<a tabindex="0" href="https://github.com/mbpaschoal/ai-reliability-lab/tree/v3.0.0" aria-label="GitHub ↗ · AI Reliability Lab">GitHub ↗</a>
+<a tabindex="0" href="https://github.com/mbpaschoal/ai-reliability-lab/blob/v3.0.0/media/v3/demo.webm" aria-label="Vídeo ↗ · AI Reliability Lab">Vídeo ↗</a>
 </div>
 <details>
-<summary>Como conferir o resultado</summary>
-<p>Abra “Investigar T07” e confira o prazo das 17h. Em dez pedidos fictícios, A acertou 8/10 e identificou 2/2 urgências. B acertou 9/10, mas identificou só 1/2. Por isso, a simulação bloqueia a atualização.</p>
+<summary tabindex="0">Como conferir o resultado</summary>
+<p>Abra “Comparar versões” e selecione Qwen. Em 24 pedidos inéditos, os acertos completos passaram de 5 para 7. Veja por que os casos urgentes N04 e N15 ficaram retidos.</p>
 </details>
 <details>
-<summary>O que a simulação mede</summary>
-<p>A simulação compara regras fixas, sem executar um modelo de IA. A regra C acertou 10/10 nesta amostra. Os custos são hipotéticos. Para avaliar outra atualização, é preciso testar novos pedidos.</p>
-<a tabindex="0" href="https://github.com/mbpaschoal/ai-reliability-lab">Repositório do projeto ↗</a>
+<summary tabindex="0">O que a simulação mede</summary>
+<p>O navegador mostra resultados de testes locais com Qwen, Granite e Phi em pedidos fictícios. Os modelos não rodam no site. Os custos são simulados e a decisão continua com o analista.</p>
+<a tabindex="0" href="https://github.com/mbpaschoal/ai-reliability-lab" aria-label="Repositório do projeto ↗ · AI Reliability Lab">Repositório do projeto ↗</a>
+</details>
+<details>
+<summary tabindex="0">Versões anteriores</summary>
+<p><a tabindex="0" href="https://mbpaschoal.github.io/ai-reliability-lab/v1/" aria-label="Demo v1.0.0 · AI Reliability Lab">Demo v1.0.0</a> · <a tabindex="0" href="https://github.com/mbpaschoal/ai-reliability-lab/blob/v1.0.0/METHOD.md" aria-label="Estudo v1.0.0 · AI Reliability Lab">Estudo v1.0.0</a> · <a tabindex="0" href="https://github.com/mbpaschoal/ai-reliability-lab/tree/v1.0.0" aria-label="Código v1.0.0 · AI Reliability Lab">Código v1.0.0</a> · <a tabindex="0" href="https://github.com/mbpaschoal/ai-reliability-lab/blob/v1.0.0/media/demo.webm" aria-label="Vídeo v1.0.0 · AI Reliability Lab">Vídeo v1.0.0</a></p>
+<p><a tabindex="0" href="https://mbpaschoal.github.io/ai-reliability-lab/v2/" aria-label="Demo v2 · AI Reliability Lab">Demo v2</a> · <a tabindex="0" href="https://mbpaschoal.github.io/ai-reliability-lab/v1.1/" aria-label="Demo v1.1 · AI Reliability Lab">Demo v1.1</a></p>
 </details>
 </article>
 </div>
 <div id="list">
 <article class="planned" data-project="enterprise-ai-deployment" data-status="planned">
 <div>
-<div class="label">Planejado</div>
+<div class="label">Em desenvolvimento</div>
 <h3>Enterprise AI Deployment</h3>
 </div>
 <p>Uma integração falha durante o piloto. A equipe precisa decidir se pode seguir com a implantação.</p>

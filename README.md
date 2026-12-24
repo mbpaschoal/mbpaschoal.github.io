@@ -4,23 +4,23 @@
 
 ## English
 
-Choose **Demos** for four browser simulations. Open **How to check the result** for a clue, or **Earlier versions** for the original apps, code and studies. The other six projects are planned.
+Open any of the four demos below. The [portfolio](https://mbpaschoal.github.io/en/) includes tips and earlier versions. Enterprise AI Deployment is in development. Five more projects are planned. I developed these projects with AI assistance.
 
-- [LegalFlow v16.1](https://mbpaschoal.github.io/legal-workflow-automation/v16.1/#pilot-en) · Find the urgent request that lost its priority flag after a batch retry.
-- [Fund Intelligence v8.1.0](https://mbpaschoal.github.io/fund-intelligence-ai/v8.1/) · Check two payments and a duplicate receipt before closing the quarter.
-- [Flight Evidence v1.1.0](https://mbpaschoal.github.io/flight-evidence-ai/demo-01-v1-1/) · Match two tickets to the correct flight dates.
-- [AI Reliability Lab v1.0.0](https://mbpaschoal.github.io/ai-reliability-lab/v1/#en) · Decide whether to release a rule that improves overall accuracy but misses an urgent request. This simulation compares fixed rules on ten fictional requests without running an AI model.
+- [LegalFlow v16.2](https://mbpaschoal.github.io/legal-workflow-automation/v16.2/#pilot-en) · Find the urgent request that lost its priority flag after a batch retry.
+- [Fund Intelligence v8.2.0](https://mbpaschoal.github.io/fund-intelligence-ai/v8.2/) · Check two payments and a duplicate receipt before closing the quarter.
+- [Flight Evidence v1.2.0](https://mbpaschoal.github.io/flight-evidence-ai/demo-01-v1-2/) · Match two tickets to the correct flight dates.
+- [AI Reliability Lab v3.0.0](https://mbpaschoal.github.io/ai-reliability-lab/v3/#en) · Compare two workflows on 24 fictional requests. Recorded results show why two urgent alerts were held back. The browser runs no AI models.
 
 The examples use fictional records. Their results cannot predict performance or savings in production.
 
 ## Português
 
-Escolha **Demos** para ver as quatro simulações no navegador. Abra **Como conferir o resultado** para encontrar uma pista ou **Versões anteriores** para consultar os aplicativos originais, o código e os estudos. Os outros seis projetos estão em planejamento.
+Abra uma das quatro demonstrações abaixo. O [portfólio](https://mbpaschoal.github.io/) reúne pistas e versões anteriores. O Enterprise AI Deployment está em desenvolvimento e outros cinco projetos estão planejados. Desenvolvi os projetos com assistência de IA.
 
-- [LegalFlow v16.1](https://mbpaschoal.github.io/legal-workflow-automation/v16.1/#pilot) · Identifique o pedido urgente que perdeu a prioridade após o reenvio de um lote.
-- [Fund Intelligence v8.1.0](https://mbpaschoal.github.io/fund-intelligence-ai/v8.1/) · Confira duas parcelas e um comprovante repetido antes de fechar o trimestre.
-- [Flight Evidence v1.1.0](https://mbpaschoal.github.io/flight-evidence-ai/demo-01-v1-1/) · Associe cada bilhete à data correta do voo.
-- [AI Reliability Lab v1.0.0](https://mbpaschoal.github.io/ai-reliability-lab/v1/) · Decida se vale liberar uma regra que acerta mais casos, mas perde uma urgência. A simulação compara regras fixas em dez pedidos fictícios, sem executar um modelo de IA.
+- [LegalFlow v16.2](https://mbpaschoal.github.io/legal-workflow-automation/v16.2/#pilot) · Identifique o pedido urgente que perdeu a prioridade após o reenvio de um lote.
+- [Fund Intelligence v8.2.0](https://mbpaschoal.github.io/fund-intelligence-ai/v8.2/) · Confira duas parcelas e um comprovante repetido antes de fechar o trimestre.
+- [Flight Evidence v1.2.0](https://mbpaschoal.github.io/flight-evidence-ai/demo-01-v1-2/) · Confira os dois bilhetes e associe cada um ao voo da data local correta.
+- [AI Reliability Lab v3.0.0](https://mbpaschoal.github.io/ai-reliability-lab/v3/) · Compare dois fluxos em 24 pedidos fictícios. Os resultados gravados mostram por que dois alertas urgentes ficaram retidos. O navegador não executa modelos de IA.
 
 Os exemplos usam registros fictícios. Os resultados não permitem prever desempenho ou economia em produção.
 

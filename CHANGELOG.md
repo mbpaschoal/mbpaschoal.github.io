@@ -1,5 +1,10 @@
 # Changes / Alterações
 
+## v1.4.0 · 2026-12-24
+
+- LegalFlow v16.2, Fund Intelligence v8.2.0, Flight Evidence demo v1.2.0 and AI Reliability Lab v3.0.0. Each card keeps links to earlier releases. Enterprise AI Deployment is in development.
+- A vitrine destaca as quatro novas versões e preserva os links anteriores. O laboratório mostra resultados gravados de três modelos. O Enterprise AI Deployment está em desenvolvimento.
+
 ## v1.3.0 · 2026-12-23
 
 - Added AI Reliability Lab v1.0.0 to the four live demos. Compare rules, inspect a missed deadline alert and decide whether to release the update.
